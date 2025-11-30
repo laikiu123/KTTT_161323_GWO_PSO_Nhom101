@@ -88,9 +88,9 @@ Fitness = 0.00000000
 
 Chỉ cần thay hàm `objective()` trong code, có thể áp dụng vào các bài toán kỹ thuật thực tế như:
 
-✔ Pressure Vessel Design  
-✔ Designing Spring / Welded Beam  
-✔ Feature Selection trong Machine Learning  
-✔ Vehicle Routing / Scheduling / Path Optimization  
+- Pressure Vessel Design  
+- Designing Spring / Welded Beam  
+- Feature Selection trong Machine Learning  
+- Vehicle Routing / Scheduling / Path Optimization  
 
 ---
